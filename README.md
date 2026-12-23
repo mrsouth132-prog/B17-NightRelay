@@ -2,20 +2,20 @@
 
 **第三人称搜救游戏 · Unreal Engine 5.9 · 课程原型**
 
-清场后的留观病区又响起了呼叫铃。17 床空着，床边留有一部转接器。你可以先接通隔壁的 16 床，看看是谁循声而来。
+清场后的病区传来一通呼叫。搜救员找到 17 床时，床上没人，枕边留着一部转接器。
 
-[观看实机演示](https://mrsouth132-prog.github.io/B17-NightRelay/#film)　·　[复盘洗消层路线](https://mrsouth132-prog.github.io/B17-NightRelay/#plan)　·　[查看版本附件](https://github.com/mrsouth132-prog/B17-NightRelay/releases)
+[观看实机演示](https://mrsouth132-prog.github.io/B17-NightRelay/#film)　·　[复盘洗消层路线](https://mrsouth132-prog.github.io/B17-NightRelay/#plan)　·　[下载 720p 录像](https://github.com/mrsouth132-prog/B17-NightRelay/releases/download/course-v1.0/B17-NightRelay-720p.mp4)
 
 [![走廊尽头的 17 床与床旁转接器](media/bed17.jpg)](https://mrsouth132-prog.github.io/B17-NightRelay/)
 
-## 第一次进入医院
+## 三分钟的搜救记录
 
-你的第一件事是确认呼叫来自哪里。对准墙面的呼叫器开枪也能使它响起，但开火本身就会暴露位置。到地下后，试着隔着舱门敲三下。等里面回应，再改变敲击的间隔。
+第 31 秒，搜救员取走了空床旁的转接器。第 89 秒，他在地下隔离舱外敲了三下。舱内的回敲保留了最后两下之间的停顿。回程时，翻进来的那扇窗已经派不上用场了。
 
 | 留观病区 | 地下三层 | 急救车道 |
 | --- | --- | --- |
 | ![选择转接位置](media/call.jpg) | ![病床通过隔离舱出口](media/push.jpg) | ![车道与救护车](media/ramp.jpg) |
-| 一枚保险丝。开枪柜取步枪，还是留下它开地下的检修门？ | 你能侧身穿过倒架，病床过不去。配电间合闸后，记得看一眼西边的门。 | 推床到雨棚，回头看看调度员有没有跟上。 |
+| 枪柜和地下检修门共用一枚保险丝。录像里取了步枪。 | 甩干机启动后，南侧卷帘落下。病床沿主廊返回电梯。 | 伤员在雨棚下交接。调度员还在值守，得回去接他。 |
 
 ### 操作速查
 

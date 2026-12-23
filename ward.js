@@ -30,7 +30,7 @@ showState();
 const video=document.querySelector('video');
 if (video.dataset.film) {
   video.src=video.dataset.film;
-  const times = [[0,'接诊厅'],[29,'东留观廊'],[69,'传递窗']];
+  const times = [[0,'接诊厅'],[28,'空床'],[69,'翻窗'],[88,'回敲'],[103,'转运'],[145,'调度室'],[171,'交接']];
   for (let [sec,name] of times) {
     const b=document.createElement('button');
     const clock=document.createElement('b');
@@ -39,13 +39,4 @@ if (video.dataset.film) {
     b.onclick=()=>{video.currentTime=sec;video.play().catch(()=>{});video.scrollIntoView({block:'center'})};
     byId('chapters').append(b);
   }
-} else {
-  video.hidden=true;
-  video.style.display='none';
-  const poster=document.createElement('img');
-  poster.src='media/entrance.jpg';
-  poster.alt='接诊厅的搜救员与呼叫器';
-  poster.style.cssText='display:block;width:100%;margin-top:28px';
-  video.after(poster);
-  byId('footage').textContent='实机画面 · 接诊厅。完整搜救录像正在录制。';
 }
