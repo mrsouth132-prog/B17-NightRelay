@@ -3,20 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>空床铃 · NIGHT RELAY</title>
+<title>空床铃 · NIGHT RELAY | Windows 试玩版</title>
 <meta name="theme-color" content="#0c1010">
-<meta name="description" content="病区已经清空，17 床的呼叫铃却又响了。《空床铃》是一款第三人称生存恐怖游戏原型。在这里观看完整搜救，查看关卡路线、道具设定与制作手记。">
+<meta name="description" content="病区清场二十分钟后，17 床的呼叫灯又亮了。下载《空床铃》Windows 试玩版，或观看从病区到救护车的完整录像。">
 <meta property="og:title" content="空床铃 · NIGHT RELAY">
-<meta property="og:description" content="17 床又响了。观看三分三十七秒的完整搜救，翻阅关卡与角色设定。">
+<meta property="og:description" content="凌晨两点十七分，空病区里传来了呼叫铃。Windows 试玩版现已开放下载。">
 <meta property="og:image" content="https://mrsouth132-prog.github.io/B17-NightRelay/media/share.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="media/bell.svg" type="image/svg+xml">
-<link rel="stylesheet" href="ward.css">
+<link rel="stylesheet" href="ward.css?v=demo02">
 <link rel="preload" href="media/name.svg" as="image">
-<script src="ward.js" defer></script>
+<script src="ward.js?v=demo02" defer></script>
 </head>
 <body>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="download-icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
 <symbol id="topright" viewBox="0 0 24 24"><path d="M5 19 19 5H7m12 0v12"/></symbol>
 <symbol id="play" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z" fill="currentColor" stroke="none"/></symbol>
@@ -29,7 +30,7 @@
 <header id="mast">
 <a href="#top" class="brand"><img alt="" src="media/bell.svg" width="34" height="34">NIGHT RELAY</a>
 <nav id="nav" aria-label="站内导航">
-<a href="#film">实机录像</a><a href="#design">玩法设计</a><a href="#plan">关卡路线</a><a href="#art">美术设定</a><a href="#notes">开发手记</a>
+<a href="#film">实机录像</a><a href="#design">玩法设计</a><a href="#plan">关卡路线</a><a href="#art">美术设定</a><a href="#notes">开发手记</a><a href="#download">试玩说明</a>
 </nav>
 <a class="repo" href="https://github.com/mrsouth132-prog/B17-NightRelay" aria-label="打开 GitHub 项目"><svg><use href="#git"/></svg><span>GitHub</span><svg class="out"><use href="#topright"/></svg></a>
 <button id="menu" aria-label="菜单" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
@@ -44,8 +45,12 @@
 <div class="hero-info">
 <div class="genre"><i></i>第三人称生存恐怖</div>
 <h1 id="game-name"><img src="media/name.svg" alt="空床铃"></h1>
-<p>凌晨两点十七分，病区已经清空。<br>17 床的呼叫铃又响了。</p>
-<a class="main-play" href="#film" data-cue="0"><span><svg><use href="#play"/></svg></span>观看完整实机<small>03:37</small></a>
+<p>凌晨两点十七分，17 床的铃响了。<br>二十分钟前，病区就清空了。</p>
+<div class="hero-actions">
+<a class="download-game" href="https://github.com/mrsouth132-prog/B17-NightRelay/releases/download/demo-v0.2/B17-NightRelay-Windows-0.2.zip" download="B17-NightRelay-Windows-0.2.zip" aria-describedby="build-info"><svg aria-hidden="true"><use href="#download-icon"/></svg>下载试玩版</a>
+<a class="main-play" href="#film" data-cue="0"><span><svg aria-hidden="true"><use href="#play"/></svg></span>看实机<small>03:37</small></a>
+</div>
+<div id="build-info" class="build-info">Windows 64 位 <i></i> ZIP 1.44 GB <a href="#download">如何启动 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
 </div>
 <div class="hero-base">
 <a class="scroll" href="#film" aria-label="向下浏览"><svg><use href="#arrow"/></svg>向下浏览</a>
@@ -56,29 +61,29 @@
 </div>
 </section>
 <section id="film" class="wrap section">
-<div class="headline"><div><span class="kicker">PLAYTHROUGH</span><h2>一趟夜间搜救</h2></div>
-<a class="under" href="https://github.com/mrsouth132-prog/B17-NightRelay/releases/download/ward-v0.2/B17-NightRelay-1080p.mp4">下载高码率录像 <span>1080p · 424 MB</span> <svg><use href="#topright"/></svg></a></div>
+<div class="headline"><div><span class="kicker">PLAYTHROUGH</span><h2>从 17 床到救护车</h2></div>
+<a class="under" href="https://github.com/mrsouth132-prog/B17-NightRelay/releases/download/ward-v0.2/B17-NightRelay-1080p.mp4">下载录像 <span>1080p · 424 MB</span> <svg><use href="#topright"/></svg></a></div>
 <div id="screen"><video id="filmPlayer" playsinline preload="none" poster="media/poster.webp" aria-label="从留观病区到急救车道，完整一局" data-film="media/ward-run.mp4"><track kind="captions" label="简体中文" srclang="zh" src="media/ward-run.vtt"></video>
 <button id="startFilm" aria-label="播放完整录像"><svg><use href="#play"/></svg></button></div>
 <div id="chapters" aria-label="跳转到指定片段"></div>
-<p class="fine">UE 5.9 独立开发版连续录制。全程开启感染者，程序按距离和视线模拟键鼠操作。音轨用本局触发的游戏音效重混。<a href="media/ward-run.vtt" download>中文字幕 ↓</a></p>
+<p class="fine">这局从洗消廊绕回病梯，途中挨了两下。全程录自 UE 5.9 开发版，程序模拟键鼠操作，音效按本局记录重混。<a href="media/ward-run.vtt" download>中文字幕 ↓</a></p>
 </section>
 <section id="design" aria-label="玩法设计">
 <div class="feature">
 <img loading="lazy" src="media/ward.webp" alt="病案室里，感染者侧着头，手停在耳边">
 <div class="wrap"><div class="copy">
 <span class="kicker">ENCOUNTERS</span>
-<h2>隔断后的脚步</h2>
-<p>从接诊厅就能看见玻璃后面站着人。打碎玻璃，几步就能进留观廊。枪声也会把附近的感染者招来。</p>
-<p>想绕开它们，可以贴着药房走。拿到床头的转接器以后，还能让远处的呼叫铃响起来，趁它们转身时通过。</p>
-<a class="jump" href="#film" data-cue="2"><svg><use href="#play"/></svg>看破窗后的交火 <time>00:02</time></a>
+<h2>玻璃后面有人</h2>
+<p>去 17 床有条近路，一枪打碎接诊厅的玻璃就能过去。麻烦的是，走廊里的感染者也听得见枪声。</p>
+<p>想省下这发子弹，可以从左边的药房绕过去。拿到床头的转接器后，试试让走廊另一头的铃响起来。</p>
+<a class="jump" href="#film" data-cue="2"><svg><use href="#play"/></svg>看接诊厅这段 <time>00:02</time></a>
 </div></div></div>
 <div class="wrap evidence">
 <div class="listen-image"><img loading="lazy" src="media/seal.webp" alt="地下隔离舱门上的红色手轮和 17 号标记"></div>
 <div class="copy">
-<span class="kicker">SOUND DESIGN</span><h2>门内又敲了三下</h2>
-<p>隔离舱外的手轮已经能转了。可以直接进去，也可以敲几下门，听一听里面的动静。</p>
-<p>这局里，头两下挨得很近，第三下慢了半拍。门里的人也停了那半拍。</p>
+<span class="kicker">SOUND DESIGN</span><h2>门里也敲了三下</h2>
+<p>给隔离舱通电后，先别急着拧手轮。按 K 敲几下门，停下来听。</p>
+<p>录像里，搜救员连敲两下，隔了半拍才敲第三下。门里传来三声敲击，停顿的地方分毫不差。</p>
 <button class="hear" id="hear" aria-label="播放门内外的敲击声"><svg><use href="#play"/></svg><span>听原声</span><span id="wave" aria-hidden="true"></span><time>00:05</time></button>
 <a class="jump" href="#film" data-cue="108.3"><svg><use href="#play"/></svg>回到隔离舱门前 <time>01:48</time></a>
 </div></div>
@@ -88,7 +93,7 @@
 <div class="wrap">
 <div class="headline"><div><span class="kicker">LEVEL DESIGN</span><h2>回程多了一张病床</h2></div>
 <a class="under" href="media/levels.png" target="_blank" rel="noopener">查看三层关卡图 <svg><use href="#topright"/></svg></a></div>
-<div class="route-intro"><p>去找人时，翻过传递窗、侧身挤过货架就能到配电间。回来时却得推一张两米多长的病床。原路走不通了。</p><p>主廊和洗消廊共用一路电。录像里，搜救员先用楼上拿到的钥匙打开西门，再把电切给东卷帘。试着换个顺序。</p></div>
+<div class="route-intro"><p>去配电间时，可以翻过传递窗，从倒下的货架之间挤过去。回来得推着一张两米多长的病床。哪怕把货架搬开，床也过不了窗。</p><p>配电间只能给一道闸门供电。升起洗消廊的东卷帘，主廊就会封死。动开关之前，最好先到洗消廊另一头看看，西门还锁着没有。</p></div>
 <div class="route-board">
 <div class="drawing">
 <div class="maphead"><b>B3　洗消层</b><span>病床转运图</span></div>
@@ -114,7 +119,7 @@
 <button class="run" id="sendBed">推床回病梯 <svg><use href="#arrow"/></svg></button>
 </div>
 </div>
-<p class="fine">示意图把转向和推行时间压缩了。两条线取自游戏实际轨迹，主廊长 32.29 米，洗消廊长 38.89 米。</p>
+<p class="fine">两条路线都取自游戏里的推床记录。图上加快了推行速度。</p>
 </div>
 </section>
 <section id="art" class="wrap section">
@@ -129,12 +134,28 @@
 </section>
 <section id="notes" class="notes">
 <div class="wrap">
-<div><span class="kicker">DEVELOPMENT</span><h2>开发手记</h2><p>《空床铃》是用 Unreal Engine 5.9 制作的单人游戏原型。这里保留了课程版的测试记录，也记下了独立试玩版改过的地方。</p></div>
+<div><span class="kicker">DEVELOPMENT</span><h2>开发手记</h2><p>第一次录洗消廊这段，搜救员死在了隔离舱门口。后来翻了记录才发现，卷帘刚一升起来，污衣间里那个人就已经往外走了。</p></div>
 <div class="reading">
-<a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/recording.md"><span>开卷帘后，身后多了一个人<small>本次录像与关卡改动</small></span><svg><use href="#topright"/></svg></a>
-<a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/engineering.md"><span>保险丝在哪一刻扣掉<small>课程版交互、转弯与足部测试</small></span><svg><use href="#topright"/></svg></a>
-<a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/credits.md"><span>模型、声音与制作工具<small>素材来源和公开范围</small></span><svg><use href="#topright"/></svg></a>
+<a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/recording.md"><span>开门之前，先回头看看<small>洗消廊的两次试跑</small></span><svg><use href="#topright"/></svg></a>
+<a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/engineering.md"><span>松开按键，保险丝还在吗？<small>从开枪柜到推床过弯</small></span><svg><use href="#topright"/></svg></a>
+<a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/credits.md"><span>模型和声音从哪里来<small>原始素材与制作说明</small></span><svg><use href="#topright"/></svg></a>
 </div></div>
+</section>
+<section id="download" aria-labelledby="download-title">
+<div class="wrap install">
+<div class="install-info">
+<span class="kicker">WINDOWS　/　0.2</span>
+<h2 id="download-title">试玩《空床铃》</h2>
+<p>Windows 64 位，简体中文，键鼠操作。<br>没有存档，退出后从接诊厅重新开始。</p>
+<a class="download-game" href="https://github.com/mrsouth132-prog/B17-NightRelay/releases/download/demo-v0.2/B17-NightRelay-Windows-0.2.zip" download="B17-NightRelay-Windows-0.2.zip" aria-label="下载试玩版，Windows 64 位，1.44 GB"><svg aria-hidden="true"><use href="#download-icon"/></svg>下载试玩版</a><span class="filesize">ZIP · 1.44 GB</span>
+</div>
+<div class="howto">
+<h3>第一次启动</h3>
+<p>完整解压后，打开 <code>B17-NightRelay</code> 文件夹，双击 <code>NightRelay.exe</code>。无需安装虚幻编辑器。</p>
+<p>标题画面按 <kbd>F</kbd> 进入病区。游戏里按 <kbd>M</kbd> 看地图，按 <kbd>Esc</kbd> 暂停并查看操作。</p>
+<a class="under" href="https://github.com/mrsouth132-prog/B17-NightRelay/releases/tag/demo-v0.2">GitHub 下载页与文件校验值 <svg aria-hidden="true"><use href="#topright"/></svg></a>
+</div>
+</div>
 </section>
 </main>
 <footer><div class="wrap"><span>NIGHT RELAY　/　空床铃</span><a href="https://github.com/mrsouth132-prog/B17-NightRelay">GitHub <svg><use href="#topright"/></svg></a><a href="#top">回到顶部 ↑</a></div></footer>

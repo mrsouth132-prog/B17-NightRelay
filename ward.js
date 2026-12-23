@@ -103,13 +103,13 @@ function refresh(){
  $('#divider').classList.toggle('open',power&&!south);
  send.disabled=!power||moving||arrived;
  send.innerHTML=(arrived?'已到达':moving?'推行中':'推床回病梯')+icon('arrow');
- if(arrived)notice('已抵达病梯',south?'走洗消廊多推了 6.60 米，避开主廊。':'主廊直接通往病梯，少走了 6.60 米。');
- else if(moving)notice(south?'沿洗消廊转运':'沿主廊转运','床已过岔口，途中不能再换线路。');
+ if(arrived)notice('已抵达病梯',south?'走洗消廊避开了主廊，多推了 6.60 米。':'主廊直接通往病梯，少走了 6.60 米。');
+ else if(moving)notice(south?'沿洗消廊转运':'沿主廊转运','推床出发后就不能再换路了。');
  else if(!power)notice('配电间还没合闸',west?'西门开了。现在可以去配电间送电。':'先合闸，或用保卫室的维修钥匙开西门。');
  else if(south)notice('洗消廊　38.89 米','东卷帘升起，主廊的隔离闸落下了。');
- else notice('主廊　32.29 米',west?'东卷帘还没升起。要改道，现在就可以切换。':'主廊已经能走。想绕路，要先打开洗消廊的西门。');
+ else notice('主廊　32.29 米',west?'要走洗消廊，先升起东卷帘。':'主廊已经能走。想绕路，要先打开洗消廊的西门。');
 }
-actions[0].onclick=()=>{if(west){notice('西门已经打开','门闩从内侧拨开，也可以用钥匙从外侧开锁。');return} west=true;refresh()};
+actions[0].onclick=()=>{if(west){notice('西门已经打开','从里面可以拨开门闩，从外面开门要用维修钥匙。');return} west=true;refresh()};
 actions[1].onclick=()=>{if(power){notice('已恢复供电','用东卷帘开关选择回程。');return}power=true;refresh()};
 actions[2].onclick=()=>{
  if(!power)return notice('卷帘没动','配电间还没送电。');
@@ -135,10 +135,10 @@ send.onclick=()=>{
 $('#reset').onclick=()=>{cancelAnimationFrame(animation);west=power=south=moving=arrived=false;refresh();placeCart(0)};
 refresh();placeCart(0);
 const collection=[
- {id:'bed',label:'17 床转运床',en:'TRANSFER BED',draw:['bed0','bed3','bed1'],views:['俯视','侧视'],close:['rest','cloth'],real:'bedside',body:'枕头还在，床单堆在一头。走到床边才能看清转接器。地下的转运床连推把算上约 2.14 米，拐弯时要给推床的人也留出位置。'},
- {id:'pack',label:'搜救装备',en:'RESCUE KIT',draw:['pack4','helmet0','pack2'],views:['头盔','背包侧视'],close:['gear','gearcloth'],real:'hero',body:'镜头大多跟在搜救员身后，玩家看得最久的是背包和肩膀。救援包的粗拉链、织带和反光条都留在了背面，走廊里有一点侧光就能看出轮廓。'},
- {id:'patient',label:'蒙眼感染者',en:'PATIENT',draw:['patient0','patient1','patient2'],views:['正面','侧面'],close:['band','hand'],real:'porter',body:'隔着玻璃，最先看见的是眼睛上的纱布。走近以后才看得清病号服上的污迹和手指上的伤口。病案室里的感染者把手抬到耳边，隔着玻璃也能看到这个动作。'},
- {id:'van',label:'急救车',en:'AMBULANCE',draw:['van4','van1','van2'],views:['侧面','车头'],close:['truck','lamp'],real:'driver',body:'从病梯里出来，最先看到的是车灯。伤员在雨棚下交接，调度室却在车道另一头。最后还得绕到车尾，面对两扇后门确认撤离。'}
+ {id:'bed',label:'17 床转运床',en:'TRANSFER BED',draw:['bed0','bed3','bed1'],views:['俯视','侧视'],close:['rest','cloth'],real:'bedside',body:'连推把算在内，转运床长约 2.14 米。拐弯时床头已经进了门，推床的人还在门外。画回程路线时，门口得给人也留出位置。'},
+ {id:'pack',label:'搜救装备',en:'RESCUE KIT',draw:['pack4','helmet0','pack2'],views:['头盔','背包侧视'],close:['gear','gearcloth'],real:'hero',body:'镜头大多跟在搜救员身后。经过一扇亮着灯的门，肩头的反光条先亮起来，接着才看得清背包上的织带和拉链。'},
+ {id:'patient',label:'蒙眼感染者',en:'PATIENT',draw:['patient0','patient1','patient2'],views:['正面','侧面'],close:['band','hand'],real:'porter',body:'病案室里，那个人时不时把手抬到耳边。隔着玻璃能看清眼睛上缠的纱布。走近了，才看得见他手指上的伤。'},
+ {id:'van',label:'急救车',en:'AMBULANCE',draw:['van4','van1','van2'],views:['侧面','车头'],close:['truck','lamp'],real:'driver',body:'一出病梯就能看见车灯。推床只送到雨棚下，接应的人还在车道另一头的调度室里。撤离前，记得再绕到车尾去。'}
 ];
 const subjects=all('#subjects button'),modes=all('#modes button');
 let subject=0,mode=0;
