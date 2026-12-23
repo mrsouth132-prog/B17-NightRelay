@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101719"><meta name="description" content="留观病区的 17 床空着，呼叫铃却响了。观看《空床铃》实机搜救，亲手试一次地下转运的开闸顺序。">
+<title>空床铃 · NIGHT RELAY</title>
+<link rel="stylesheet" href="ward.css">
+</head>
+<body>
+<header><div class="row"><a class="mark" href="#top"><span aria-hidden="true">✚</span> B17 <i></i> NIGHT RELAY</a><nav><a href="#film">实机</a><a href="#plan">关卡</a><a href="#tests">测试</a><a href="https://github.com/mrsouth132-prog/B17-NightRelay">GitHub ↗</a></nav></div></header>
+<main id="top">
+<section class="hero">
+<div class="inner"><div class="eyebrow">01F　/　留观病区　　17 床呼叫</div>
+<h1>空床铃</h1>
+<p>病区清场后，17 床又响了。<br>你赶到床边，却没有人。</p>
+<a class="cta" href="#film"><svg viewBox="0 0 20 20" width="19" aria-hidden="true"><path fill="currentColor" d="M5 2 L18 10 L5 18Z"/></svg>观看实机</a><a class="text" href="#plan">试排转运路线　↓</a></div>
+<div class="line"><span>搜救决策 · 第三人称</span><span>UNREAL ENGINE 5.9　/　课程版</span></div>
+</section>
+<section class="inner art" id="film">
+<div class="tag">01　/　现场录像</div>
+<h2>从空床到救护车</h2>
+<div class="flex"><p>病床梯坠入地下三层。门打开时，你听到隔离舱里传来敲击声。用另一种节奏敲回去，再听一次。</p>
+<a class="arrow" href="https://github.com/mrsouth132-prog/B17-NightRelay/releases">版本附件 ↗</a></div>
+<video controls playsinline preload="none" poster="media/entrance.jpg" aria-label="医院搜救实机录像，固定时间步长，关闭感染者"></video>
+<div id="chapters"></div>
+<p class="note" id="footage">课程版使用预设输入，关闭感染者，便于查看通路和交接。录像不代表实时帧率。独立试玩版另行发布。</p>
+</section>
+<section id="plan" class="paper"><div class="inner art">
+<div class="tag">02　/　地下三层</div><h2>哪条路推得过一张病床？</h2>
+<p>主廊被堵住了。试着开通南侧洗消廊，再启动甩干机引开追兵。留意刚才打通的路还在不在。</p>
+<div class="plan">
+<div>
+<svg viewBox="0 0 580 398" role="img" aria-label="地下三层洗消区示意图。隔离舱在右上，电梯在左侧，南侧路线经过卷帘和西闩。">
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" fill="none" stroke="#263b3b" opacity=".09"/></pattern></defs>
+<path d="M8 9H572V338H8Z" fill="url(#grid)" stroke="#344242" stroke-width="4"/>
+<path d="M140 10V115M140 154V211 M255 10V72 M255 115V135 M255 172V210 M364 10V78 M364 112V211 M474 10V120 M474 161V210 M8 226H33 M73 226H225 M264 226H385 M427 226H490 M535 226H571 M364 279V337" fill="none" stroke="#66716b" stroke-width="2.2"/>
+<g fill="#273c3d" text-anchor="middle"><text x="74" y="52">卸货厅</text><text x="74" y="103">病床梯</text><text x="196" y="52">消毒库</text><text x="310" y="52">配电间</text><text x="419" y="52">留置区</text><text x="521" y="52">隔离舱</text><text x="468" y="312">污衣间</text><text x="192" y="312">洗消廊</text></g>
+<path d="M515 138H463Q448 138 437 152L426 164Q414 179 391 179H94Q52 179 52 137V118" fill="none" stroke="#667479" stroke-width="4" stroke-dasharray="7 5"/>
+<path id="detour" d="M515 138H463Q448 138 437 152L426 164Q405 186 405 240Q405 267 362 267H91Q52 267 52 222V118" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M515 138H463Q448 138 437 152L426 164 M52 175 V118" fill="none" stroke="#243d43" stroke-width="4"/>
+<path d="M42 127L52 112L62 127Z" fill="#243d43"/>
+<circle cx="515" cy="138" r="7" fill="#243d43"/>
+<g class="small"><text x="493" y="120">起点</text><text x="285" y="164">主廊</text><text x="79" y="250">西闩</text><text x="438" y="250">卷帘</text><text x="235" y="251">手动闸</text></g>
+<path id="latch" d="M33 226H73" stroke="#b14120" stroke-width="8"/><path id="roll" d="M385 226H427" stroke="#b14120" stroke-width="8"/>
+<circle id="power" cx="309" cy="96" r="7" fill="#beb6a6" stroke="#354643" stroke-width="2"/>
+<path d="M14 371H62" stroke="#667479" stroke-width="4" stroke-dasharray="7 5"/><text x="73" y="377">主廊 32.3 m</text>
+<path id="legend" d="M266 371H312" stroke-width="5"/><text x="324" y="377">洗消廊 38.9 m</text>
+</svg>
+</div>
+<div class="controls">
+<div class="resetline"><b>现场操作</b><button type="button" id="reset">重置 ↺</button></div>
+<button class="switch" id="start"><span>配电间合闸</span><b>未供电</b></button>
+<button class="switch" id="west"><span>从廊内开西闩</span><b>锁闭</b></button>
+<button class="switch" id="motor"><span>启动甩干机</span><b>卷帘升起</b></button>
+<div role="status" aria-live="polite"><strong id="result"></strong><div id="reason"></div></div>
+</div></div>
+<p class="note">交互图简化了行走和门体升降时间，只验证通路条件。实际推床要在距起点 6.1 米内选定路线。</p>
+</div></section>
+<section class="inner art" id="tests">
+<div class="tag">03　/　独立测试片段</div>
+<h2>倒地后仍有威胁</h2>
+<div class="seq"><figure><img loading="lazy" src="media/stagger.jpg" alt="受击后感染者躯干前倾"><figcaption>01　失衡</figcaption></figure><figure><img loading="lazy" src="media/fall.jpg" alt="倒地后的骨骼姿态"><figcaption>02　倒地</figcaption></figure><figure><img loading="lazy" src="media/crawl.jpg" alt="感染者撑起身体"><figcaption>03　支撑</figcaption></figure></div>
+<p>两次局部测试中，躯干受击的感染者重新站起后，在第 6.30 秒挥击。右腿受伤的个体没有站起来，第 2.33 秒就已伸手抓向玩家。落点与方向不同，不能只凭这两次记录比较伤害效果。</p>
+<div class="links"><a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/engineering.md">开发记录与数据 ↗</a><a href="https://github.com/mrsouth132-prog/B17-NightRelay/tree/main/code">运行示例代码 ↗</a><a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/credits.md">制作说明 ↗</a></div>
+</section>
+</main>
+<footer><div class="row"><span>B17　/　NIGHT RELAY</span><a href="#top">回到病区 ↑</a></div></footer>
+<script src="ward.js"></script>
+</body></html>
