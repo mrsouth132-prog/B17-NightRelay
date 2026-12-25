@@ -19,4 +19,4 @@
 
 片名使用思源宋体同源字体 Noto Serif SC 排印。模型图稿采用项目中的 Blender 几何体重新渲染，并配以制作过程中的局部材质预览，供对照游戏内表现。
 
-[Windows 试玩版](https://github.com/mrsouth132-prog/B17-NightRelay/releases/tag/demo-v0.2)随游戏打包了运行所需的场景、角色与音效。仓库保留展示站、设计记录和测试示例。美术与音效素材的权利归各自权利人所有，原始素材与虚幻工程未单独发布。
+[Windows 试玩版 0.2.1](https://github.com/mrsouth132-prog/B17-NightRelay/releases/tag/demo-v0.2.1)随游戏打包了运行所需的场景、角色与音效。仓库保留展示站、设计记录和测试示例。美术与音效素材的权利归各自权利人所有，原始素材与虚幻工程未单独发布。

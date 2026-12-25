@@ -11,9 +11,9 @@
 <meta property="og:image" content="https://mrsouth132-prog.github.io/B17-NightRelay/media/share.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="media/bell.svg" type="image/svg+xml">
-<link rel="stylesheet" href="ward.css?v=demo02">
+<link rel="stylesheet" href="ward.css?v=demo021">
 <link rel="preload" href="media/name.svg" as="image">
-<script src="ward.js?v=demo02" defer></script>
+<script src="ward.js?v=demo021" defer></script>
 </head>
 <body>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -47,10 +47,10 @@
 <h1 id="game-name"><img src="media/name.svg" alt="空床铃"></h1>
 <p>凌晨两点十七分，17 床的铃响了。<br>二十分钟前，病区就清空了。</p>
 <div class="hero-actions">
-<a class="download-game" href="https://github.com/mrsouth132-prog/B17-NightRelay/releases/download/demo-v0.2/B17-NightRelay-Windows-0.2.zip" download="B17-NightRelay-Windows-0.2.zip" aria-describedby="build-info"><svg aria-hidden="true"><use href="#download-icon"/></svg>下载试玩版</a>
+<a class="download-game" href="https://github.com/mrsouth132-prog/B17-NightRelay/releases/download/demo-v0.2.1/B17-NightRelay-Windows-0.2.1.zip" download="B17-NightRelay-Windows-0.2.1.zip" aria-describedby="build-info"><svg aria-hidden="true"><use href="#download-icon"/></svg>下载试玩版</a>
 <a class="main-play" href="#film" data-cue="0"><span><svg aria-hidden="true"><use href="#play"/></svg></span>看实机<small>03:37</small></a>
 </div>
-<div id="build-info" class="build-info">Windows 64 位 <i></i> ZIP 1.44 GB <a href="#download">如何启动 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+<div id="build-info" class="build-info">0.2.1 <i></i> Windows 64 位 <i></i> 1.43 GB <a href="#download">如何启动 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
 </div>
 <div class="hero-base">
 <a class="scroll" href="#film" aria-label="向下浏览"><svg><use href="#arrow"/></svg>向下浏览</a>
@@ -66,7 +66,7 @@
 <div id="screen"><video id="filmPlayer" playsinline preload="none" poster="media/poster.webp" aria-label="从留观病区到急救车道，完整一局" data-film="media/ward-run.mp4"><track kind="captions" label="简体中文" srclang="zh" src="media/ward-run.vtt"></video>
 <button id="startFilm" aria-label="播放完整录像"><svg><use href="#play"/></svg></button></div>
 <div id="chapters" aria-label="跳转到指定片段"></div>
-<p class="fine">这局从洗消廊绕回病梯，途中挨了两下。全程录自 UE 5.9 开发版，程序模拟键鼠操作，音效按本局记录重混。<a href="media/ward-run.vtt" download>中文字幕 ↓</a></p>
+<p class="fine">0.2 版实机录像。回程走洗消廊，途中挨了两下。全程由程序模拟键鼠操作，音效按本局记录重新混音。<a href="media/ward-run.vtt" download>中文字幕 ↓</a></p>
 </section>
 <section id="design" aria-label="玩法设计">
 <div class="feature">
@@ -93,7 +93,7 @@
 <div class="wrap">
 <div class="headline"><div><span class="kicker">LEVEL DESIGN</span><h2>回程多了一张病床</h2></div>
 <a class="under" href="media/levels.png" target="_blank" rel="noopener">查看三层关卡图 <svg><use href="#topright"/></svg></a></div>
-<div class="route-intro"><p>去配电间时，可以翻过传递窗，从倒下的货架之间挤过去。回来得推着一张两米多长的病床。哪怕把货架搬开，床也过不了窗。</p><p>配电间只能给一道闸门供电。升起洗消廊的东卷帘，主廊就会封死。动开关之前，最好先到洗消廊另一头看看，西门还锁着没有。</p></div>
+<div class="route-intro"><p>去配电间时，翻过传递窗，再从倒下的货架中间侧身挤过去，能省一大段路。回来推着两米多长的病床，只能走门。</p><p>配电间只能给一道闸门供电。升起洗消廊的东卷帘，主廊就会封死。合闸前先去看一眼西门，别把病床堵在洗消廊里。</p></div>
 <div class="route-board">
 <div class="drawing">
 <div class="maphead"><b>B3　洗消层</b><span>病床转运图</span></div>
@@ -134,26 +134,27 @@
 </section>
 <section id="notes" class="notes">
 <div class="wrap">
-<div><span class="kicker">DEVELOPMENT</span><h2>开发手记</h2><p>第一次录洗消廊这段，搜救员死在了隔离舱门口。后来翻了记录才发现，卷帘刚一升起来，污衣间里那个人就已经往外走了。</p></div>
+<div><span class="kicker">DEVELOPMENT</span><h2>开发手记</h2><p>接诊厅的桌上放着七发手枪弹。测试拾取动作时，弹药数加了七，画面里却只看得到搜救员的后背。</p></div>
 <div class="reading">
+<a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/pickup.md"><span>桌上的七发子弹<small>0.2.1 拾取镜头对照</small></span><svg><use href="#topright"/></svg></a>
 <a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/recording.md"><span>开门之前，先回头看看<small>洗消廊的两次试跑</small></span><svg><use href="#topright"/></svg></a>
-<a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/engineering.md"><span>松开按键，保险丝还在吗？<small>从开枪柜到推床过弯</small></span><svg><use href="#topright"/></svg></a>
+<a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/engineering.md"><span>枪柜开到一半松了手<small>从开枪柜到推床过弯</small></span><svg><use href="#topright"/></svg></a>
 <a href="https://github.com/mrsouth132-prog/B17-NightRelay/blob/main/docs/credits.md"><span>模型和声音从哪里来<small>原始素材与制作说明</small></span><svg><use href="#topright"/></svg></a>
 </div></div>
 </section>
 <section id="download" aria-labelledby="download-title">
 <div class="wrap install">
 <div class="install-info">
-<span class="kicker">WINDOWS　/　0.2</span>
+<span class="kicker">WINDOWS　/　0.2.1</span>
 <h2 id="download-title">试玩《空床铃》</h2>
 <p>Windows 64 位，简体中文，键鼠操作。<br>没有存档，退出后从接诊厅重新开始。</p>
-<a class="download-game" href="https://github.com/mrsouth132-prog/B17-NightRelay/releases/download/demo-v0.2/B17-NightRelay-Windows-0.2.zip" download="B17-NightRelay-Windows-0.2.zip" aria-label="下载试玩版，Windows 64 位，1.44 GB"><svg aria-hidden="true"><use href="#download-icon"/></svg>下载试玩版</a><span class="filesize">ZIP · 1.44 GB</span>
+<a class="download-game" href="https://github.com/mrsouth132-prog/B17-NightRelay/releases/download/demo-v0.2.1/B17-NightRelay-Windows-0.2.1.zip" download="B17-NightRelay-Windows-0.2.1.zip" aria-label="下载试玩版 0.2.1，Windows 64 位，1.43 GB"><svg aria-hidden="true"><use href="#download-icon"/></svg>下载试玩版</a><span class="filesize">ZIP · 1.43 GB</span>
 </div>
 <div class="howto">
 <h3>第一次启动</h3>
 <p>完整解压后，打开 <code>B17-NightRelay</code> 文件夹，双击 <code>NightRelay.exe</code>。无需安装虚幻编辑器。</p>
-<p>标题画面按 <kbd>F</kbd> 进入病区。游戏里按 <kbd>M</kbd> 看地图，按 <kbd>Esc</kbd> 暂停并查看操作。</p>
-<a class="under" href="https://github.com/mrsouth132-prog/B17-NightRelay/releases/tag/demo-v0.2">GitHub 下载页与文件校验值 <svg aria-hidden="true"><use href="#topright"/></svg></a>
+<p>确认标题画面左上角显示 0.2.1，按 <kbd>F</kbd> 进入病区。游戏里按 <kbd>M</kbd> 看地图，按 <kbd>Esc</kbd> 暂停并查看操作。</p>
+<a class="under" href="https://github.com/mrsouth132-prog/B17-NightRelay/releases/tag/demo-v0.2.1">0.2.1 更新说明与校验值 <svg aria-hidden="true"><use href="#topright"/></svg></a>
 </div>
 </div>
 </section>
